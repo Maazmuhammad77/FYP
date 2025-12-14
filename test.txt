@@ -1,0 +1,3 @@
+Node.js is a JavaScript runtime.
+Express is used to build APIs.
+Gemini is a large language model by Google.
